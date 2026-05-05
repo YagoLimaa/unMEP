@@ -1,0 +1,5 @@
+services:
+  timesheet:
+    build: .
+    volumes:
+      - .:/app
